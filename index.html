@@ -77,8 +77,8 @@
   footer p{font-size:12.5px;color:var(--muted)}
 
   nav.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);display:flex;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 10px rgba(0,0,0,.05)}
-  nav.tabbar button{flex:1;background:none;border:0;padding:8px 0 7px;font-size:11px;color:var(--muted);font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
-  nav.tabbar button .ic{font-size:20px;line-height:1}
+  nav.tabbar button{flex:1;background:none;border:0;padding:8px 0 7px;font-size:10px;color:var(--muted);font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+  nav.tabbar button .ic{font-size:19px;line-height:1}
   nav.tabbar button.on{color:var(--orange-dark)}
     .btn-line{background:#06C755;}
   </style>
@@ -113,11 +113,6 @@
       <iframe src="https://www.youtube.com/embed/JQHjDmBDG40" title="みらいチケット紹介動画" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
-    <h2>協会について</h2>
-    <p>みらいチケットひろめよう協会は、奈良県の齊藤さんと沖縄県の山川さんから日本の窓口を任され、創始者の想いを全国に普及することを目的として設立しました。</p>
-    <p>共感して頂いた一人ひとりと、共に活動していくことを是として活動していきます。</p>
-    <p><strong>あなたも協会の仲間になって、共に活動しませんか？</strong></p>
-
     <a class="btn" href="#" data-goto="exam">みらいチケット検定を受ける</a>
     <a class="btn insta" href="https://www.instagram.com/mirai_ticket_jp/" target="_blank" rel="noopener">Instagram（@mirai_ticket_jp）</a>
     <p class="small">Instagramでは、実際に使われたメッセージカードの両面を投稿しています。</p>
@@ -133,12 +128,25 @@
       <div class="step"><div class="n">4</div><div><div class="t">お礼が返ってくる</div><p>食事を受け取った子どもから、買った人へお礼のメッセージが返ります。</p></div></div>
     </div>
 
+  </section>
+
+  <!-- 協会 -->
+  <section class="page" id="page-about">
+    <h2>協会について</h2>
+    <p>みらいチケットひろめよう協会は、奈良県の齊藤さんと沖縄県の山川さんから日本の窓口を任され、創始者の想いを全国に普及することを目的として設立しました。</p>
+    <p>共感して頂いた一人ひとりと、共に活動していくことを是として活動していきます。</p>
+
     <h2>広がる輪</h2>
     <p>みらいチケットは、2018年に奈良県橿原市の「げんきカレー」から始まりました。その後、沖縄の「タコライスラバーズ」を中心に広がり、協力店は200店以上になっています。2026年には沖縄のファミリーマートでの実証も始まりました。</p>
+  </section>
 
+  <!-- 仲間 -->
+  <section class="page" id="page-join">
     <h2>仲間になるには</h2>
+    <p><strong>あなたも協会の仲間になって、共に活動しませんか？</strong></p>
     <p>「みらいチケット検定」を受けて合格すると、「コネクター」の名刺がプレゼントされます（費用は全て協会が負担します）。協会は、一緒に活動する仲間を募集しています。</p>
     <a class="btn" href="#" data-goto="exam">検定について見る</a>
+    <a class="btn insta" href="https://www.instagram.com/mirai_ticket_jp/" target="_blank" rel="noopener">Instagram（@mirai_ticket_jp）</a>
   </section>
 
   <!-- 人びと -->
@@ -181,9 +189,9 @@
   <section class="page" id="page-exam">
     <h2>みらいチケット検定</h2>
     <p>みらいチケットや、一般的な「こども食堂」などの仕組みや違い、社会的意義を正しく理解し、広めていくための検定です。1問解答するごとに解説が表示されます。</p>
-        <div class="video">
-                <iframe src="https://www.youtube.com/embed/LRKQW-7dTYw" title="みらいチケット検定のご案内" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>iframe>
-        </div>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/LRKQW-7dTYw" title="みらいチケット検定のご案内" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
     <div class="exam-box">
       <ul>
         <li>2026年11月1日開始</li>
@@ -241,7 +249,9 @@
 <nav class="tabbar">
   <button data-tab="home" class="on"><span class="ic">🏠</span>ホーム</button>
   <button data-tab="how"><span class="ic">🎫</span>しくみ</button>
+  <button data-tab="about"><span class="ic">🏢</span>協会</button>
   <button data-tab="people"><span class="ic">👥</span>人びと</button>
+  <button data-tab="join"><span class="ic">🤝</span>仲間</button>
   <button data-tab="exam"><span class="ic">📝</span>検定</button>
   <button data-tab="videos"><span class="ic">🎬</span>動画</button>
 </nav>
@@ -260,7 +270,7 @@
     a.addEventListener('click', function(e){ e.preventDefault(); showTab(a.dataset.goto); });
   });
   var h = (location.hash || '').replace('#','');
-  if (['home','how','people','exam','videos'].indexOf(h) >= 0) showTab(h);
+  if (['home','how','about','people','join','exam','videos'].indexOf(h) >= 0) showTab(h);
 </script>
 
 </body>
