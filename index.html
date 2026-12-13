@@ -77,7 +77,7 @@
   footer p{font-size:12.5px;color:var(--muted)}
 
   nav.tabbar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:#fff;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;padding-bottom:env(safe-area-inset-bottom);box-shadow:0 -2px 10px rgba(0,0,0,.05)}
-  nav.tabbar button{flex:1 1 50%;background:none;border:0;padding:8px 0 7px;font-size:11px;color:var(--muted);font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
+  nav.tabbar button{flex:1 1 25%;background:none;border:0;padding:8px 0 7px;font-size:11px;color:var(--muted);font-weight:700;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:2px}
   nav.tabbar button .ic{font-size:20px;line-height:1}
   nav.tabbar button.on{color:var(--orange-dark)}
     .btn-line{background:#06C755;}
@@ -195,14 +195,35 @@
     <p class="small">※現状は、みらいチケットの理事である上田雄大の公式ラインを借りている。</p>
   </section>
 
-  <!-- 仲間たち -->
-  <section class="page" id="page-members">
+  <!-- スポンサー -->
+  <section class="page" id="page-sponsors">
+    <h2>スポンサー</h2>
+    <p>みらいチケットの活動を支えてくださっているスポンサーの皆さまをご紹介します。</p>
+  </section>
+
+  <!-- 導入店舗 -->
+  <section class="page" id="page-stores">
+    <h2>導入店舗</h2>
+    <p>みらいチケットを導入している店舗をご紹介します。</p>
+  </section>
+
+  <!-- 取次店舗 -->
+  <section class="page" id="page-agencies">
+    <h2>取次店舗</h2>
+    <p>みらいチケットの取次店舗をご紹介します。</p>
+  </section>
+
+  <!-- アンバサダー -->
+  <section class="page" id="page-ambassador">
     <h2>アンバサダー</h2>
     <p>「アンバサダー」は、アンバサダー検定に合格した方です。みらいチケットの活動に共感し、地域や周りの人へこの取り組みを広めていく応援者です。</p>
     <p>アンバサダーに興味のある方は、アポイントメイト公式LINEからお気軽にお問い合わせください。</p>
     <a class="btn btn-line" href="https://lin.ee/CgkOChp" target="_blank" rel="noopener">アポイントメイト公式LINE</a>
     <p class="small">※現状は、みらいチケットの理事である上田雄大の公式ラインを借りている。</p>
+  </section>
 
+  <!-- コネクター -->
+  <section class="page" id="page-connector">
     <h2>コネクター</h2>
     <p>「コネクター」は、みらいチケット検定に合格した方にお渡しする称号です。合格すると、「コネクター」の名刺をプレゼントします（印刷代などの費用は全て協会が負担します）。</p>
     <p>コネクターは、みらいチケットの仕組みと想いを正しく理解し、周りの人へ広めていく仲間です。名刺を使って、活動を紹介していただけます。</p>
@@ -249,9 +270,13 @@
 
 <nav class="tabbar">
   <button data-tab="home" class="on"><span class="ic">🏠</span>ホーム</button>
-  <button data-tab="exam"><span class="ic">📝</span>検定</button>
-  <button data-tab="members"><span class="ic">🤝</span>仲間たち</button>
   <button data-tab="videos"><span class="ic">🎬</span>動画</button>
+  <button data-tab="exam"><span class="ic">📝</span>検定</button>
+  <button data-tab="sponsors"><span class="ic">🏢</span>スポンサー</button>
+  <button data-tab="stores"><span class="ic">🏪</span>導入店舗</button>
+  <button data-tab="agencies"><span class="ic">🤲</span>取次店舗</button>
+  <button data-tab="ambassador"><span class="ic">📣</span>アンバサダー</button>
+  <button data-tab="connector"><span class="ic">🤝</span>コネクター</button>
 </nav>
 
 <script>
@@ -268,7 +293,7 @@
     a.addEventListener('click', function(e){ e.preventDefault(); showTab(a.dataset.goto); });
   });
   var h = (location.hash || '').replace('#','');
-  if (['home','exam','members','videos'].indexOf(h) >= 0) showTab(h);
+  if (['home','videos','exam','sponsors','stores','agencies','ambassador','connector'].indexOf(h) >= 0) showTab(h);
 </script>
 
 </body>
