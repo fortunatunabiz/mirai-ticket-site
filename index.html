@@ -113,10 +113,24 @@
       <iframe src="https://www.youtube.com/embed/JQHjDmBDG40" title="みらいチケット紹介動画" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
     </div>
 
+    <h2>みらいチケットのしくみ</h2>
+    <div class="steps">
+      <div class="step"><div class="n">1</div><div><div class="t">チケットを買う</div><p>支援者が協力店でチケット（1枚300円）を購入し、子どもへの手書きメッセージを添えます。</p></div></div>
+      <div class="step"><div class="n">2</div><div><div class="t">店頭に掲示される</div><p>メッセージカードはお店に掲示され、子どもたちが見られるようになります。</p></div></div>
+      <div class="step"><div class="n">3</div><div><div class="t">子どもが無料で食事</div><p>子どもがチケットを使って、無料で食事を受け取ります。</p></div></div>
+      <div class="step"><div class="n">4</div><div><div class="t">お礼が返ってくる</div><p>食事を受け取った子どもから、買った人へお礼のメッセージが返ります。</p></div></div>
+    </div>
+
+    <h2>広がる輪</h2>
+    <p>みらいチケットは、2018年に奈良県橿原市の「げんきカレー」から始まりました。その後、沖縄の「タコライスラバーズ」を中心に広がり、協力店は200店以上になっています。2026年には沖縄のファミリーマートでの実証も始まりました。</p>
+
     <h2>協会について</h2>
     <p>みらいチケットひろめよう協会は、奈良県の齊藤さんと沖縄県の山川さんから日本の窓口を任され、創始者の想いを全国に普及することを目的として設立しました。</p>
     <p>共感して頂いた一人ひとりと、共に活動していくことを是として活動していきます。</p>
     <p><strong>あなたも協会の仲間になって、共に活動しませんか？</strong></p>
+
+    <h2>仲間になるには</h2>
+    <p>「みらいチケット検定」を受けて合格すると、「コネクター」の名刺がプレゼントされます（費用は全て協会が負担します）。協会は、一緒に活動する仲間を募集しています。</p>
 
     <a class="btn" href="#" data-goto="exam">みらいチケット検定を受ける</a>
     <a class="btn insta" href="https://www.instagram.com/mirai_ticket_jp/" target="_blank" rel="noopener">Instagram（@mirai_ticket_jp）</a>
@@ -154,24 +168,6 @@
     </div>
 
     <a class="btn sub" href="#" data-goto="videos">関係者の動画を見る</a>
-  </section>
-
-  <!-- しくみ -->
-  <section class="page" id="page-how">
-    <h2>みらいチケットのしくみ</h2>
-    <div class="steps">
-      <div class="step"><div class="n">1</div><div><div class="t">チケットを買う</div><p>支援者が協力店でチケット（1枚300円）を購入し、子どもへの手書きメッセージを添えます。</p></div></div>
-      <div class="step"><div class="n">2</div><div><div class="t">店頭に掲示される</div><p>メッセージカードはお店に掲示され、子どもたちが見られるようになります。</p></div></div>
-      <div class="step"><div class="n">3</div><div><div class="t">子どもが無料で食事</div><p>子どもがチケットを使って、無料で食事を受け取ります。</p></div></div>
-      <div class="step"><div class="n">4</div><div><div class="t">お礼が返ってくる</div><p>食事を受け取った子どもから、買った人へお礼のメッセージが返ります。</p></div></div>
-    </div>
-
-    <h2>広がる輪</h2>
-    <p>みらいチケットは、2018年に奈良県橿原市の「げんきカレー」から始まりました。その後、沖縄の「タコライスラバーズ」を中心に広がり、協力店は200店以上になっています。2026年には沖縄のファミリーマートでの実証も始まりました。</p>
-
-    <h2>仲間になるには</h2>
-    <p>「みらいチケット検定」を受けて合格すると、「コネクター」の名刺がプレゼントされます（費用は全て協会が負担します）。協会は、一緒に活動する仲間を募集しています。</p>
-    <a class="btn" href="#" data-goto="exam">検定について見る</a>
   </section>
 
   <!-- 検定 -->
@@ -253,7 +249,6 @@
 
 <nav class="tabbar">
   <button data-tab="home" class="on"><span class="ic">🏠</span>ホーム</button>
-  <button data-tab="how"><span class="ic">🎫</span>しくみ</button>
   <button data-tab="exam"><span class="ic">📝</span>検定</button>
   <button data-tab="members"><span class="ic">🤝</span>仲間たち</button>
   <button data-tab="videos"><span class="ic">🎬</span>動画</button>
@@ -273,7 +268,7 @@
     a.addEventListener('click', function(e){ e.preventDefault(); showTab(a.dataset.goto); });
   });
   var h = (location.hash || '').replace('#','');
-  if (['home','how','exam','members','videos'].indexOf(h) >= 0) showTab(h);
+  if (['home','exam','members','videos'].indexOf(h) >= 0) showTab(h);
 </script>
 
 </body>
