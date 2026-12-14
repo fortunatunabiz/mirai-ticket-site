@@ -55,7 +55,9 @@
   .step .t{font-weight:800;margin-bottom:2px}
   .step p{margin:0;font-size:14px}
 
-  .person{background:var(--card);border:1px solid #ffe0b2;border-radius:16px;padding:18px;margin:14px 0}
+  .person{background:var(--card);border:1px solid #ffe0b2;border-radius:16px;padding:18px;margin:14px 0;overflow:hidden}
+  .person .face{width:84px;height:84px;border-radius:50%;object-fit:cover;float:left;margin:2px 14px 8px 0;border:3px solid #ffe0b2;background:#fff3e0}
+  .person .face-ph{display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:12px;font-weight:700}
   .person .role{display:inline-block;background:var(--orange);color:#fff;font-size:12px;font-weight:700;border-radius:999px;padding:2px 12px}
   .person h3{font-size:19px;margin:8px 0 2px}
   .person .yomi{font-size:13px;color:var(--muted)}
@@ -139,6 +141,7 @@
     <h2>関係者のご紹介</h2>
 
     <div class="person">
+      <img class="face" src="saito.jpg" alt="齊藤 樹さん" style="object-position:78% 50%">
       <span class="role">先駆者</span>
       <h3>齊藤 樹さん</h3>
       <div class="yomi">さいとう しげる ／ 元気カレー（げんきカレー）</div>
@@ -149,6 +152,7 @@
     </div>
 
     <div class="person">
+      <img class="face" src="yamakawa.jpg" alt="山川 宗徳さん" style="object-position:50% 22%">
       <span class="role">継承者</span>
       <h3>山川 宗徳さん</h3>
       <div class="yomi">やまかわ むねのり ／ タコライスラバーズ</div>
@@ -160,6 +164,7 @@
     </div>
 
     <div class="person">
+      <img class="face" src="motokariya.jpg" alt="本仮屋 まさみさん" style="object-position:32% 50%">
       <span class="role">継承者</span>
       <h3>本仮屋 まさみさん</h3>
       <div class="yomi">もとかりや まさみ ／ 一般社団法人タコライスラバーズ 代表理事</div>
@@ -228,6 +233,22 @@
   <section class="page" id="page-stores">
     <h2>導入店舗</h2>
     <p>みらいチケットを導入している店舗をご紹介します。</p>
+
+    <div class="person">
+      <div class="face face-ph">写真</div>
+      <span class="role">導入店舗</span>
+      <h3>店舗名が入ります</h3>
+      <div class="yomi">エリア・ジャンルが入ります</div>
+      <p>紹介文が入ります。</p>
+    </div>
+
+    <div class="person">
+      <div class="face face-ph">写真</div>
+      <span class="role">導入店舗</span>
+      <h3>店舗名が入ります</h3>
+      <div class="yomi">エリア・ジャンルが入ります</div>
+      <p>紹介文が入ります。</p>
+    </div>
   </section>
 
   <!-- 取次店舗 -->
