@@ -64,6 +64,12 @@
   .person p{font-size:14.5px}
   .person .links{margin-top:10px;display:flex;flex-direction:column;gap:8px}
   .person .links a{font-weight:700;text-decoration:none;font-size:14px}
+  .cgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px;margin:14px 0}
+  .cmember{background:var(--card);border:1px solid #ffe0b2;border-radius:16px;padding:14px 8px;text-align:center}
+  .cmember .face{width:84px;height:84px;border-radius:50%;object-fit:cover;border:3px solid #ffe0b2;background:#fff3e0}
+  .cmember .face-ph{width:84px;height:84px;border-radius:50%;margin:0 auto;display:flex;align-items:center;justify-content:center;color:var(--muted);font-size:11px;font-weight:700;border:3px solid #ffe0b2;background:#fff3e0}
+  .cmember .role{display:inline-block;background:var(--orange);color:#fff;font-size:11px;font-weight:700;border-radius:999px;padding:2px 10px;margin-top:8px}
+  .cmember h3{font-size:16px;margin:6px 0 0}
   blockquote{background:#fff;border-left:4px solid var(--orange);padding:10px 14px;margin:12px 0;font-size:14.5px;border-radius:0 10px 10px 0}
 
   .vgrid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:12px 0}
@@ -303,6 +309,68 @@
     <h2>コネクター</h2>
     <p>「コネクター」は、みらいチケット検定に合格した方にお渡しする称号です。合格すると、「コネクター」の名刺をプレゼントします（印刷代などの費用は全て協会が負担します）。</p>
     <p>コネクターは、みらいチケットの仕組みと想いを正しく理解し、周りの人へ広めていく仲間です。名刺を使って、活動を紹介していただけます。</p>
+    <div class="cgrid">
+      <div class="cmember">
+        <img class="face" src="makishi.jpg" alt="真喜志 晃一さん">
+        <span class="role">No.001 理事長</span>
+        <h3>真喜志 晃一</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="ueda.jpg" alt="上田 雄大">
+        <span class="role">No.002 理事</span>
+        <h3>上田 雄大</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="ieda.jpg" alt="家田 祐さん">
+        <span class="role">No.003 理事</span>
+        <h3>家田 祐</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="hata.jpg" alt="畑 亜姫子さん">
+        <span class="role">No.004 コネクター</span>
+        <h3>畑 亜姫子</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="shimura.jpg" alt="志村 千香子さん">
+        <span class="role">No.005 コネクター</span>
+        <h3>志村 千香子</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="igarashi.jpg" alt="五十嵐 将樹さん">
+        <span class="role">No.006 コネクター</span>
+        <h3>五十嵐 将樹</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="shimaya.jpg" alt="島谷 博行さん">
+        <span class="role">No.007 コネクター</span>
+        <h3>島谷 博行</h3>
+      </div>
+      <div class="cmember">
+        <div class="face-ph">写真準備中</div>
+        <span class="role">No.008 コネクター</span>
+        <h3>藤田 麗奈</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="kaneda-yuki.jpg" alt="金田 雄貴さん">
+        <span class="role">No.009 コネクター</span>
+        <h3>金田 雄貴</h3>
+      </div>
+      <div class="cmember">
+        <div class="face-ph">写真準備中</div>
+        <span class="role">No.010 コネクター</span>
+        <h3>加藤 喜一</h3>
+      </div>
+      <div class="cmember">
+        <img class="face" src="kuramochi.jpg" alt="倉持 学さん">
+        <span class="role">No.011 コネクター</span>
+        <h3>倉持 学</h3>
+      </div>
+      <div class="cmember">
+        <div class="face-ph">写真準備中</div>
+        <span class="role">No.012 コネクター</span>
+        <h3>金田 史織</h3>
+      </div>
+    </div>
     <p>合格者にお渡しする「コネクター」名刺のサンプルです。</p>
     <p><img src="makishi-card.png" alt="コネクター名刺のサンプル（真喜志晃一さん）" style="max-width:100%;height:auto;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.15);"></p>
     <a class="btn" href="#" data-goto="exam">検定を受ける</a>
